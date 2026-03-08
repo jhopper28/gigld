@@ -3,22 +3,142 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GiGLD Support</title>
+    <title>GiGLD - Support</title>
     <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
         body {
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-            max-width: 600px;
-            margin: 80px auto;
-            padding: 0 20px;
-            text-align: center;
-            color: #333;
+            background: #2E8FD4;
+            color: #fff;
+            min-height: 100vh;
         }
-        h1 { font-size: 2rem; margin-bottom: 0.25em; }
-        p { color: #666; }
+        .container {
+            max-width: 640px;
+            margin: 0 auto;
+            padding: 60px 24px 80px;
+        }
+        header { text-align: center; margin-bottom: 48px; }
+        header h1 {
+            font-size: 2.8rem;
+            font-weight: 800;
+            letter-spacing: 0.02em;
+            margin-bottom: 8px;
+        }
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.85;
+        }
+        section {
+            background: rgba(255, 255, 255, 0.12);
+            border-radius: 16px;
+            padding: 28px 24px;
+            margin-bottom: 20px;
+        }
+        section h2 {
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+        section p, section li {
+            font-size: 0.95rem;
+            line-height: 1.6;
+            opacity: 0.92;
+        }
+        section ul {
+            list-style: none;
+            padding: 0;
+        }
+        section ul li {
+            padding: 6px 0;
+            padding-left: 1.2em;
+            position: relative;
+        }
+        section ul li::before {
+            content: "\2022";
+            position: absolute;
+            left: 0;
+            opacity: 0.6;
+        }
+        .faq-item { margin-bottom: 16px; }
+        .faq-item:last-child { margin-bottom: 0; }
+        .faq-item h3 {
+            font-size: 0.95rem;
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+        .faq-item p {
+            font-size: 0.9rem;
+            opacity: 0.85;
+        }
+        a { color: #fff; }
+        .contact-link {
+            display: inline-block;
+            margin-top: 8px;
+            background: rgba(255, 255, 255, 0.2);
+            padding: 10px 24px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: background 0.2s;
+        }
+        .contact-link:hover { background: rgba(255, 255, 255, 0.3); }
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 0.8rem;
+            opacity: 0.5;
+        }
     </style>
 </head>
 <body>
-    <h1>GiGLD</h1>
-    <p>Support site coming soon.</p>
+    <div class="container">
+        <header>
+            <h1>GiGLD</h1>
+            <p>A playful world of characters, sounds, and imagination</p>
+        </header>
+
+        <section>
+            <h2>About the App</h2>
+            <p>GiGLD is a creative play app for kids and families. Tap colorful characters to hear fun sounds, drag them around to build your own imaginary scenes, tap the star to switch between day and night, and spin the sun with a tap. There are no rules — just play.</p>
+        </section>
+
+        <section>
+            <h2>How to Play</h2>
+            <ul>
+                <li>Tap any character to hear its sound</li>
+                <li>Drag characters around to create your own scenes</li>
+                <li>Tap the star in the sky to change from day to night</li>
+                <li>Tap the sun to give it a spin</li>
+                <li>Use multiple fingers at once for even more fun</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>FAQ</h2>
+            <div class="faq-item">
+                <h3>What ages is GiGLD for?</h3>
+                <p>GiGLD is designed for young children but fun for all ages. There is no text to read, no scores, and no ads.</p>
+            </div>
+            <div class="faq-item">
+                <h3>Does the app require an internet connection?</h3>
+                <p>No. GiGLD works entirely offline once installed.</p>
+            </div>
+            <div class="faq-item">
+                <h3>Does GiGLD collect any data?</h3>
+                <p>No. GiGLD does not collect, store, or transmit any personal information. There are no accounts, no analytics, and no third-party services.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Support</h2>
+            <p>Having trouble or have a question? Get in touch and we'll help.</p>
+            <a class="contact-link" href="mailto:support@gigld.app">support@gigld.app</a>
+        </section>
+
+        <footer>
+            <p>&copy; 2025 GiGLD</p>
+        </footer>
+    </div>
 </body>
 </html>
